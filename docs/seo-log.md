@@ -7,11 +7,11 @@ Weekly entries appended by the `/switchy-seo` skill. Newest at the bottom.
 | URL | Added | Indexed? |
 |---|---|---|
 | /switchy/blog/ | 2026-07-10 | Yes — 2026-07-20. URL Inspection 2026-10-01: Submitted and indexed, last crawl 2026-08-30; 3 impr, pos 3.0 (22–28 Sep) |
-| /switchy/blog/universal-control-vs-switching-devices/ | 2026-07-10 | Yes — 2026-07-20. **Retitled 2026-11-16** (question-style title + visible FAQ, PR). URL Inspection 2026-11-16: indexed, last crawl 2026-10-22. Baseline 87 imp, 1 click, pos 7.2 (7–13 Nov). Snippet test runs to 2026-11-30 at the earliest (needs a recrawl after deploy). **URL Inspection 2026-11-23: still last crawled 2026-10-22, so Google has not seen the new title yet. Request Indexing.** |
+| /switchy/blog/universal-control-vs-switching-devices/ | 2026-07-10 | Yes — 2026-07-20. **Retitled 2026-11-16** (question-style title + visible FAQ, PR). URL Inspection 2026-11-16: indexed, last crawl 2026-10-22. Baseline 87 imp, 1 click, pos 7.2 (7–13 Nov). Snippet test runs to 2026-11-30 at the earliest (needs a recrawl after deploy). URL Inspection 2026-11-23: still last crawled 2026-10-22. **URL Inspection 2026-11-30: still last crawled 2026-10-22 (two weeks after the title went live). Request Indexing again; the test clock has not started.** |
 | /switchy/blog/kvm-switch-for-two-macs/ | 2026-07-10 | Yes — 2026-07-20. URL Inspection 2026-10-01: indexed, last crawl 2026-09-25; 22 impr, 0 clicks, pos 9.0 |
 | /switchy/blog/one-keyboard-mouse-mac-mini-macbook/ | 2026-07-10 | Yes — 2026-07-20. Retitled 2026-10-01; recrawled 2026-10-01 and again 2026-11-13. Test closed 2026-11-16: flat (422 / 2 / 8.6 → 366 / 1 / 8.0), title kept |
-| /switchy/blog/magic-keyboard-pairing-mode/ | 2026-07-10 | **Yes — 2026-07-24.** URL Inspection 2026-11-23: indexed, last crawl 2026-11-12. **Meta description test 2026-11-23** (PR). Baseline 1,108 imp / 4 clicks / pos 6.4 / CTR 0.36% (15–21 Nov). Evaluate no earlier than 2026-12-07 (needs a recrawl after deploy) |
-| /switchy/blog/magic-keyboard-multiple-devices/ | 2026-07-10 | **Yes — 2026-07-24.** Retitled 2026-09-14 and 2026-10-12 (question-style title). URL Inspection 2026-11-16: indexed, last crawl 2026-11-11. **Test #2 closed 2026-11-16: kept** — 689 / 6 / 8.4 → 797 / 9 / 6.5 (7–13 Nov) |
+| /switchy/blog/magic-keyboard-pairing-mode/ | 2026-07-10 | **Yes — 2026-07-24.** URL Inspection 2026-11-23: indexed, last crawl 2026-11-12. **Meta description test 2026-11-23** (PR). Baseline 1,108 imp / 4 clicks / pos 6.4 / CTR 0.36% (15–21 Nov). Evaluate no earlier than 2026-12-07 (needs a recrawl after deploy). **Recrawled 2026-11-28** (live description confirmed). Clock starts then, so evaluate on the 7–13 Dec window (run of 2026-12-14). 22–28 Nov (mostly old snippet): 1,297 / 5 / 7.2 |
+| /switchy/blog/magic-keyboard-multiple-devices/ | 2026-07-10 | **Yes — 2026-07-24.** Retitled 2026-09-14 and 2026-10-12 (question-style title). URL Inspection 2026-11-16: indexed, last crawl 2026-11-11. **Test #2 closed 2026-11-16: kept** — 689 / 6 / 8.4 → 797 / 9 / 6.5 (7–13 Nov). URL Inspection 2026-11-30: indexed, last crawl 2026-11-18. **Meta description test #3 2026-11-30** (PR; title unchanged). Baseline 1,227 / 13 / 4.6 / CTR 1.06% (22–28 Nov). Evaluate no earlier than 2026-12-14, after a recrawl |
 | /switchy/ (homepage) | 2026-07-10 | Yes — 2026-07-20. URL Inspection 2026-10-12: indexed, **recrawled 2026-10-03** (after the 2026-10-01 softwareVersion/FAQ edit); 16 impr, 2 clicks, pos 3.6 |
 | /switchy/blog/mac-mini-without-keyboard-mouse/ | 2026-10-01 | **Yes — confirmed 2026-10-12.** URL Inspection: Submitted and indexed, Google canonical = own URL; 502 impr, 4 clicks, pos 7.5 in its first full week (3–9 Oct) |
 
@@ -1506,3 +1506,106 @@ has been unindexed for 14+ days.
 **Next (30 Nov):** confirm Universal Control was recrawled and start its 14-day clock; confirm the
 pairing-mode description deployed and was recrawled; watch whether the +40% week holds or was a
 spike (daily impressions peaked 16 Nov and eased to 617 by 21 Nov).
+
+---
+
+## 2026-11-30 (cloud routine, API) — Impressions +13%, clicks flat at 79, position 5.44 → 5.87; meta description test on multiple devices
+
+**Data:** Search Console API (`fetch_gsc.py`), `sc-domain:mangobuns.com`, Web. Current
+**22–28 Nov**, previous **15–21 Nov** (the same window as last entry's "current" week, so the
+"prev" values below match the 2026-11-23 table).
+
+**Site-wide:** impressions **5,141 → 5,785 (+13%)**; clicks **78 → 79**; CTR **1.52% → 1.37%**;
+impression-weighted position **5.44 → 5.87** (worse). Last week's +40% held and impressions grew
+again. Clicks did not grow with them. Daily: 659/9, 895/12, 928/7, 887/14, 829/12, 864/16, 723/9.
+Devices: desktop 3,579 / 49 (5.14), mobile 2,113 / 30 (7.09), tablet 93 / 0 (6.18). Mobile grew
+1,592 → 2,113 impressions and ranks lower, which explains part of the position slip.
+
+**Pages (prev → current):**
+
+| Page | Impr | Clicks | Pos |
+|---|---:|---:|---:|
+| Mac mini without keyboard/mouse | 1,245 → 1,321 | 16 → 25 | 5.5 → 5.4 |
+| Pairing mode | 1,108 → 1,297 | 4 → 5 | 6.4 → 7.2 |
+| Multiple devices | 1,065 → 1,227 | 18 → 13 | 4.2 → 4.6 |
+| How-to switching | 998 → 1,028 | 21 → 20 | 4.9 → 5.3 |
+| Mac mini + MacBook | 654 → 876 | 7 → 6 | 6.4 → 7.1 |
+| Comparison | 131 → 98 | 5 → 4 | 7.3 → 6.9 |
+| Universal Control | 61 → 41 | 1 → 2 | 7.9 → 8.5 |
+| Switchy homepage | 30 → 26 | 4 → 3 | 2.6 → 3.8 |
+| KVM | 17 → 18 | 2 → 1 | 6.9 → 6.7 |
+| Blog hub | 11 → 10 | 0 → 0 | 4.9 → 5.1 |
+| mangobuns.com/ | 11 → 1 | 0 → 0 | 1.5 → 1.0 |
+| Privacy | 4 → — | 0 → — | 4.0 → — |
+
+**Notable queries (page ← query):**
+- Multiple devices ← **`can magic keyboard connect to multiple devices` 32 imp / 0 clicks / pos
+  2.3** (was 31 / 0 / 2.9). That is two weeks and 63 impressions in the top 3 with no click. Variants
+  rank even higher and also get nothing: `can apple magic keyboard connect…` 8 / 0 / 2.5, `can a
+  magic keyboard connect…` 6 / 0 / 1.5, `can you connect apple keyboard…` 6 / 0 / 3.5. Page CTR is
+  1.06% at an average position of 4.6.
+- Pairing mode ← `how to put magic keyboard in pairing mode` 32 / 0 / 8.1, `magic keyboard pairing
+  mode` 27 / 0 / 6.3, `how to connect magic keyboard` 20 / 0 / 11.2 (new at this volume), plus the
+  usual pair / discoverable tail at pos 5–15. Most of this week ran on the old description.
+- Mac mini without keyboard/mouse ← `how to setup mac mini without mouse or keyboard` 27 / 1 / 3.2
+  (pos 4.7 → 3.2) and a broad setup tail at pos 3.5–6. Clicks 16 → 25.
+- Mac mini + MacBook ← `mac mini keyboard and mouse` 13 / 0 / 11.2.
+- Comparison ← `magic switch` 13 / 0 / 12.2, `magic switch mac` 10 / 0 / 7.7, `switchmymagic`
+  9 / 0 / 2.7 (navigational, as before).
+- Small signals: `connect magic keyboard to iphone` 6 / 0 / 5.5 (+ iPhone/iPad variants about 15 imp
+  in total), `how to switch magic mouse between macs` 4 / 0 / 9.5, `magic trackpad multiple devices`
+  4 / 0 / 9.5, `logitech mx keys s compare … macbook and a windows desktop` 2 / 0 / 3.0.
+
+**Experiments running:**
+- Pairing mode (description, merged 2026-11-23): the live page serves the new description, and URL
+  Inspection shows a **recrawl on 2026-11-28**. So this week's 1,297 / 5 / 7.2 is almost all old
+  snippet. Position slipped 6.4 → 7.2, which is under the 1-position revert threshold and happened
+  before Google saw the change. The clock starts 28 Nov. Evaluate on 7–13 Dec.
+- Universal Control (title + visible FAQ, merged 2026-11-16): **still last crawled 2026-10-22.**
+  The new title has been live two weeks and Google hasn't fetched it. Request Indexing again. The
+  page is small (41 imp), so this is low stakes.
+
+**Indexing (URL Inspection API, 2026-11-30):** all 12 sitemap URLs `Submitted and indexed`, Google
+canonical = own URL. Recent crawls: homepage 29 Nov, pairing mode and Mac mini + MacBook 28 Nov,
+comparison 25 Nov. Universal Control and KVM have not been crawled since 22 Oct. No URL has been
+unindexed for 14+ days.
+
+**Health:** all 12 sitemap URLs return HTTP 200. `--submit-sitemap` succeeded
+(`sc-domain:mangobuns.com`).
+
+**Applied (PR, not yet deployed):**
+- Multiple devices: meta description test #3. The snippet last changed 2026-10-12 and test #2
+  closed 2026-11-16, so it is outside any window. Rationale: the site's largest top-3 CTR flag for
+  two weeks running, page clicks fell 18 → 13 while impressions rose, and 1.06% CTR at pos 4.6 is
+  far below what a top-5 result should get. The title won its test and still matches the query,
+  so the **title, H1, body and FAQ are unchanged**. The old description opened by giving away the
+  whole answer ("Only one at a time"). The new one gives the same answer but adds why a reader
+  should click: the reason (no switch button), the 4 compared workarounds and the Logitech
+  Easy-Switch comparison. All three are already on the page.
+  - Description, og:description and Article JSON-LD description: "Only one at a time — but here are
+    4 ways to use one Magic Keyboard with two Macs, plus the same limits for Magic Trackpad and
+    Mouse." → "One device at a time, and there is no switch button. Compare 4 ways to share it
+    between two Macs, plus how it stacks up against Logitech Easy-Switch." (149 characters)
+  - Sitemap lastmod 2026-10-12 → 2026-11-30. dateModified and the visible "Updated" line are
+    unchanged (same convention as the pairing-mode test: the article content didn't change).
+  - **Baseline:** 1,227 imp / 13 clicks / pos 4.6 / CTR 1.06% (22–28 Nov);
+    `can magic keyboard connect to multiple devices` 32 / 0 / 2.3. Evaluate no earlier than 14 Dec,
+    after a recrawl. If position drops by more than 1 or clicks fall further, revert.
+
+**Considered, rejected:**
+- Pairing mode: inside its test window and recrawled only on 28 Nov. Don't touch it.
+- Universal Control: inside its window and not yet recrawled.
+- Mac mini + MacBook (876 / 6 / 7.1; `mac mini keyboard and mouse` pos 11.2): impressions +34%
+  and its position slip is probably dilution from the new queries. Next week's candidate for a
+  second snippet test if CTR stays under 1%. I kept to one new test this week because the pairing
+  test is only just live.
+- Mac mini without keyboard/mouse and How-to: improving or flat with healthy CTR (1.9–2.0%). Leave.
+- New post: no uncovered cluster with volume. The iPhone/iPad pairing queries (about 15 imp in
+  total) fit the existing pairing-mode page. Magic Mouse/Trackpad multi-device queries are 4 imp
+  each and are covered on the multiple-devices page. Playbook troubleshooting ideas still lack
+  evidence (`magic keyboard not showing up in bluetooth` 4 imp, also served by pairing mode).
+- Comparison `magic switch*`: navigational competitor queries, same call as before.
+
+**Next (7 Dec):** check that the multiple-devices description deployed and was recrawled; take a
+first look at pairing mode on the new snippet (full evaluation 14 Dec); keep checking for a
+Universal Control recrawl; decide on a Mac mini + MacBook snippet test.
