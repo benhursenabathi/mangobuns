@@ -427,6 +427,36 @@ a:focus-visible {
   text-align: left;
 }
 
+.cta-section__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.cta-section .cta {
+  margin-top: 0;
+}
+
+.container .cta-section__trial {
+  color: var(--page-muted);
+  font-size: 14px;
+  letter-spacing: -0.01em;
+}
+
+.container .cta-section__trial:hover,
+.container .cta-section__trial:focus-visible {
+  color: var(--page-ink);
+}
+
+.container .cta-section__note {
+  margin: 20px 0 0;
+  color: var(--page-muted);
+  font-size: 12px;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+}
+
 .container .compatibility-note {
   display: block;
   width: min(560px, 100%);
