@@ -105,7 +105,6 @@
       margin-top: 0.5rem;
     }
     .cta:hover { opacity: 0.8; }
-    .cta-section { text-align: center; margin: 3rem 0; }
 
     footer {
       margin-top: 3rem;
@@ -133,7 +132,7 @@
     "description": "Comparing the best apps to switch Magic Keyboard, Trackpad, and Mouse between Macs.",
     "url": "https://mangobuns.com/switchy/compare/",
     "datePublished": "2026-04-04",
-    "dateModified": "2026-08-26",
+    "dateModified": "2026-11-30",
     "author": { "@type": "Organization", "name": "Mangobuns" }
   }
   </script>
@@ -163,7 +162,7 @@
   </header>
   <div class="container">
     <h1>Best Apps to Switch Magic Devices Between Macs (2026)</h1>
-    <p class="subtitle">Last updated August 2026</p>
+    <p class="subtitle">Last updated November 2026</p>
 
     <p>If you use a Magic Keyboard, Trackpad, or Mouse with more than one Mac, you know the pain: open System Settings, forget the device, wait for it to <a href="/switchy/blog/magic-keyboard-pairing-mode/">become discoverable again</a>, re-pair, repeat. Apple's Magic accessories <a href="/switchy/blog/magic-keyboard-multiple-devices/">pair with one device at a time by design</a>, so there's no built-in way around it. Several apps solve this. Here's how they compare.</p>
 
@@ -192,8 +191,15 @@
         <tr>
           <td><strong>License</strong></td>
           <td class="highlight">Lifetime, up to 5 Macs</td>
-          <td>Lifetime</td>
+          <td>Lifetime, all your personal Macs</td>
           <td>2 Macs (5-Mac option extra)</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td><strong>Free trial</strong></td>
+          <td class="highlight"><span class="check">3 days</span></td>
+          <td><span class="cross">No</span> (7-day refund)</td>
+          <td><span class="cross">No</span> (14-day refund)</td>
           <td>N/A</td>
         </tr>
         <tr>
@@ -206,7 +212,7 @@
         <tr>
           <td><strong>Magic Trackpad</strong></td>
           <td><span class="check">Yes</span></td>
-          <td><span class="cross">No</span></td>
+          <td><span class="check">Yes</span></td>
           <td><span class="check">Yes</span></td>
           <td><span class="cross">Shared, not switched</span></td>
         </tr>
@@ -227,35 +233,28 @@
         <tr>
           <td><strong>Switch all at once</strong></td>
           <td><span class="check">Yes</span></td>
-          <td><span class="cross">One at a time</span></td>
+          <td><span class="check">Yes</span></td>
           <td><span class="check">Yes</span></td>
           <td>N/A</td>
         </tr>
         <tr>
-          <td><strong>Auto-discovery</strong></td>
-          <td><span class="check">Bonjour</span></td>
-          <td><span class="cross">Manual setup</span></td>
-          <td><span class="check">Local network</span></td>
-          <td><span class="check">iCloud</span></td>
-        </tr>
-        <tr>
           <td><strong>Privacy</strong></td>
-          <td class="highlight">Local switching, no analytics</td>
-          <td>Not specified</td>
-          <td>Local network</td>
+          <td class="highlight">No data collected</td>
+          <td>No data collected</td>
+          <td>No data collected</td>
           <td>iCloud required</td>
         </tr>
         <tr>
           <td><strong>Min macOS</strong></td>
           <td class="highlight">14.0 Sonoma or later</td>
-          <td>13.0 Ventura</td>
+          <td>12 Monterey (older versions run on 11 Big Sur)</td>
           <td>13.0 Ventura</td>
           <td>12.4 Monterey</td>
         </tr>
         <tr>
           <td><strong>Architecture</strong></td>
           <td class="highlight">Universal · Intel + Apple silicon</td>
-          <td>Not listed</td>
+          <td>Universal · Intel + Apple silicon</td>
           <td>Not listed</td>
           <td>Not listed</td>
         </tr>
@@ -264,10 +263,10 @@
 
     <h2>Switchy</h2>
     <p>Switchy is a menu bar app that detects your Magic accessories and lets you switch all of them to another Mac with a single click. It uses Bonjour to automatically discover other Macs running Switchy on your local network — no manual configuration, no cloud accounts. All communication stays on your local network.</p>
-    <p>At $12.99 with a lifetime license for up to 5 Macs — and a free 3-day trial — it's the best value for multi-Mac setups. It supports Magic Keyboard (including Touch ID), Magic Trackpad, and Magic Mouse.</p>
+    <p>It costs $12.99 for a lifetime license covering up to 5 Macs, and it's the only app here with a free trial: 3 days, fully featured, so you can try it on your own setup before paying. It supports Magic Keyboard (including Touch ID), Magic Trackpad, and Magic Mouse. Because discovery runs over your local network, your Macs need to be on the same network.</p>
 
     <h2>Magic Switch</h2>
-    <p>Magic Switch was one of the first apps in this space. It supports Magic Keyboard and Magic Mouse and works from the menu bar. At $14.99 it's the most expensive option, and it handles devices one at a time rather than switching everything at once. It doesn't support Magic Trackpad.</p>
+    <p>Magic Switch was one of the first apps in this space. It supports Magic Keyboard (including Touch ID), Magic Trackpad, and Magic Mouse, and can switch them all at once from the menu bar, a keyboard shortcut, or Apple Shortcuts. Your Macs pair directly over Bluetooth using a shared Magic ID that you enter on each Mac, so they don't need to be on the same Wi-Fi network. It collects no data and has no license server. At $14.99 it's the most expensive option, but one purchase covers all your personal Macs. There's no free trial; instead you get a 7-day refund.</p>
 
     <h2>SwitchMyMagic</h2>
     <p>SwitchMyMagic is the cheapest option at $7.99 and supports all three Magic device types. The standard license covers two Macs, with a 5-device license available at extra cost. It includes a "Sleep & Switch" feature that puts the other Mac to sleep when switching.</p>
@@ -277,12 +276,14 @@
 
     <h2>Which should you choose?</h2>
     <p>If you work at a desk with multiple Macs side by side and just need cursor sharing, <strong>Universal Control</strong> is free and built in.</p>
-    <p>If you need to actually <em>switch</em> your Magic devices between Macs — different rooms, different desks, work and personal — <strong>Switchy</strong> offers the best combination of features, price, and privacy. One click, all devices, up to 5 Macs on one license, no cloud account.</p>
+    <p>If you need to actually <em>switch</em> your Magic devices between Macs — different rooms, different desks, work and personal — <strong>Switchy</strong> is the easiest to set up: install it on each Mac and they find each other automatically, with nothing to configure. One click moves all your devices, it costs less than Magic Switch, and it's the only one you can try free before you buy.</p>
 
     <div class="cta-section">
-      <a href="https://mangobuns.lemonsqueezy.com/checkout/buy/68fb31f9-8ae3-45db-bcc3-b7e49bec2817" class="cta">Buy once — $12.99</a>
-      <p style="margin-top: 0.75rem;"><a href="/switchy/downloads/Switchy.dmg" style="color: #666; font-size: 0.85rem;">or download the free 3-day trial &rarr;</a></p>
-      <p class="compatibility-note">Supports Intel and Apple silicon Macs · macOS 14+.</p>
+      <div class="cta-section__actions">
+        <a href="https://mangobuns.lemonsqueezy.com/checkout/buy/68fb31f9-8ae3-45db-bcc3-b7e49bec2817" class="cta">Buy once — $12.99</a>
+        <a href="/switchy/downloads/Switchy.dmg" class="cta-section__trial">or download the free 3-day trial &rarr;</a>
+      </div>
+      <p class="cta-section__note">Supports Intel and Apple silicon Macs · macOS 14+.</p>
     </div>
 
     <footer>&copy; 2026 Mangobuns. <a href="/switchy/">Switchy</a> &middot; <a href="/switchy/blog/">Blog</a> &middot; <a href="/switchy/privacy/">Privacy</a></footer>
