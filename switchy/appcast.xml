@@ -9,6 +9,30 @@
     <!-- Add new versions above this line -->
 
     <item>
+      <title>Beta 2.0 (build 96)</title>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:version>96</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 23 Dec 2026 11:02:14 +0000</pubDate>
+      <enclosure
+        url="https://github.com/benhursenabathi/mangobuns/releases/download/switchy-beta-v2.0-build96/Switchy-Beta-2.0-build96.dmg"
+        sparkle:edSignature="odmkNmkxBH+bBel6oX1sie8FGTUTi+yck4Lcg5/mdOGF9LUk+21Mdx7RZjA8oJN6o4KGNXIRj1HtS0b2ObTgBA=="
+        length="7568621"
+        type="application/octet-stream"/>
+      <description><![CDATA[
+        <h2>Beta build 96</h2>
+        <ul>
+          <li>A sleeping Mac that is still visible on the network no longer delays every release by up to 15 seconds.</li>
+          <li>Connect All never unpairs or pairs a device the other Mac did not release.</li>
+          <li>One stuck Bluetooth command no longer blocks the app until relaunch.</li>
+          <li>A failed pair no longer restarts Bluetooth, so AirPods stay connected.</li>
+          <li>To verify: switch one device with a third Mac asleep, then run Connect All with AirPods connected.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Version 2.0 (build 95)</title>
       <sparkle:version>95</sparkle:version>
       <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
